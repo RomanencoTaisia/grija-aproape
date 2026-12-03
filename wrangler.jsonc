@@ -1,0 +1,11 @@
+// Настройки Cloudflare Worker для сайта Grijă Aproape.
+// Секреты BOT_TOKEN и CHAT_ID хранятся в Cloudflare (Settings → Variables and Secrets), не здесь.
+{
+  "name": "grija-aproape",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-04",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  }
+}
